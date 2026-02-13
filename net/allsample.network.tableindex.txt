@@ -1,0 +1,2 @@
+nodes_num	edges_num	average_degree	nodes_connectivity	edges_connectivity	average_path_length	graph_diameter	graph_density	clustering_coefficient	betweenness_centralization	degree_centralization	modularity
+31	100	6.45161290322581	0	0	2.0418118466899	11.1859296482412	0.21505376344086	0.680781758957655	0.119616858237548	0.28494623655914	0.24955

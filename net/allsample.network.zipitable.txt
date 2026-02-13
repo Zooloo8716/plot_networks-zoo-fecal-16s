@@ -1,0 +1,32 @@
+z	module	p	roles	label	role_7	Phylum
+0.623599574801616	1	0.355029585798817	Peripherals	unclassified_UCG_010	peripheral	p__Firmicutes
+0.86203470634341	1	0.336734693877551	Peripherals	unclassified_[Eubacterium]_coprostanoligenes_group	peripheral	p__Firmicutes
+0.86203470634341	1	0.438775510204082	Peripherals	unclassified_Clostridia	peripheral	p__Firmicutes
+0.623599574801616	1	0.260355029585799	Peripherals	unclassified_Clostridia_UCG_014	peripheral	p__Firmicutes
+0.146729311718027	1	0.297520661157025	Peripherals	Ruminococcus	peripheral	p__Firmicutes
+0.146729311718027	1	0.165289256198347	Peripherals	unclassified_Ruminococcaceae	peripheral	p__Firmicutes
+0.385164443259821	1	0.277777777777778	Peripherals	UCG_005	peripheral	p__Firmicutes
+0.146729311718027	1	0.578512396694215	Peripherals	NK4A214_group	peripheral	p__Firmicutes
+-0.0917058198237671	1	0	Peripherals	Monoglobus	ultra peripheral	p__Firmicutes
+-1.28388147753274	1	0.314049586776859	Peripherals	UCG_002	peripheral	p__Firmicutes
+-1.28388147753274	1	0	Peripherals	unclassified_Lachnospiraceae	ultra peripheral	p__Firmicutes
+1.1004698378852	1	0	Peripherals	Christensenellaceae_R_7_group	ultra peripheral	p__Firmicutes
+-2.23762200369992	1	0	Peripherals	Streptococcus	ultra peripheral	p__Firmicutes
+1.20948631362953	3	0.32	Peripherals	unclassified_Christensenellaceae	peripheral	p__Firmicutes
+-0.642539604115686	3	0	Peripherals	Prevotella	ultra peripheral	p__Bacteroidota
+-0.377964473009227	3	0.5	Peripherals	Treponema	peripheral	p__Spirochaetota
+-0.642539604115686	3	0.408163265306122	Peripherals	unclassified_Prevotellaceae	peripheral	p__Bacteroidota
+0.151185789203691	3	0	Peripherals	Candidatus_Saccharimonas	ultra peripheral	p__Patescibacteria
+-1.1716898663286	3	0	Peripherals	unclassified_F082	ultra peripheral	p__Bacteroidota
+1.47406144473599	3	0.56	Peripherals	Rikenellaceae_RC9_gut_group	peripheral	p__Bacteroidota
+0.261116483933547	4	0	Peripherals	Peptoclostridium	ultra peripheral	p__Firmicutes
+-0.78334945180064	4	0.486111111111111	Peripherals	Fusobacterium	peripheral	p__Fusobacteriota
+1.30558241966773	4	0	Peripherals	[Ruminococcus]_gnavus_group	ultra peripheral	p__Firmicutes
+-0.78334945180064	4	0	Peripherals	Collinsella	ultra peripheral	p__Actinobacteriota
+0	5	0	Peripherals	Proteiniclasticum	ultra peripheral	p__Firmicutes
+0	5	0.417777777777778	Peripherals	Jeotgalibaca	peripheral	p__Firmicutes
+1.56524758424985	2	0	Peripherals	Stenotrophomonas	ultra peripheral	p__Proteobacteria
+-0.670820393249937	2	0	Peripherals	Pseudomonas	ultra peripheral	p__Proteobacteria
+-0.670820393249937	2	0	Peripherals	Sphingobacterium	ultra peripheral	p__Bacteroidota
+0.447213595499958	2	0	Peripherals	Comamonas	ultra peripheral	p__Proteobacteria
+-0.670820393249937	2	0	Peripherals	Acinetobacter	ultra peripheral	p__Proteobacteria
